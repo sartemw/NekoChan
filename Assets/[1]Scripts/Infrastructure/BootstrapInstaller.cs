@@ -85,27 +85,6 @@ namespace _1_Scripts.Infrastructure
             _staticData.Load();
         }
 
-        private void BindParallaxService()
-        {
-            _parallaxService = new ParallaxService();
-            
-            Container
-                .Bind<IParallaxService>()
-                .FromInstance(_parallaxService)
-                .AsSingle();
-        }
-
-        private void BindLocalizationService()
-        {
-            _localizationService = new LocalizationService(_staticData.ForConfig(), _analyticsService);
-            Register(_localizationService);
-            
-            Container
-                .Bind<ILocalizationService>()
-                .FromInstance(_localizationService)
-                .AsSingle();
-        }
-
         private void BindAnalyticsService()
         {
             _analyticsService = new AnalyticsService();
@@ -115,55 +94,6 @@ namespace _1_Scripts.Infrastructure
                 .AsSingle();
             
             _analyticsService.Init();
-        }
-
-        private void BindWindowService()
-        {
-            _windowService = new WindowService(_uiFactory);
-            Container
-                .Bind<IWindowService>()
-                .FromInstance(_windowService)
-                .AsSingle();
-        }
-
-        private void BindUIFactory()
-        {
-            _uiFactory = new UIFactory(_assetProvider, _staticData, _persistentProgress, _adsService, Container);
-            Container
-                .Bind<IUIFactory>()
-                .FromInstance(_uiFactory)
-                .AsSingle();
-        }
-
-        private void BindPersistentProgressService()
-        {
-            _persistentProgress = new PersistentProgressService();
-            Container
-                .Bind<IPersistentProgressService>()
-                .FromInstance(_persistentProgress)
-                .AsSingle();
-        }
-
-        private void BindPersistentConfigService()
-        {
-            _persistentConfig = new PersistentConfigService()
-            {
-                ConfigReaders = ConfigReaders
-            };
-            
-            Container
-                .Bind<IPersistentConfigService>()
-                .FromInstance(_persistentConfig)
-                .AsSingle();
-        }
-
-        private void BindRandomService()
-        {
-            _randomService = new RandomService();
-            Container
-                .Bind<IRandomService>()
-                .FromInstance(_randomService)
-                .AsSingle();
         }
 
         private void BindAdsService()
@@ -189,6 +119,7 @@ namespace _1_Scripts.Infrastructure
 
             _assetProvider.Initialize();
         }
+
         private void BindInputService()
         {
             //_inputService = ChangeInputService();
@@ -197,6 +128,55 @@ namespace _1_Scripts.Infrastructure
             Container
                 .Bind<IInputService>()
                 .FromInstance(_inputService)
+                .AsSingle();
+        }
+
+        private void BindRandomService()
+        {
+            _randomService = new RandomService();
+            Container
+                .Bind<IRandomService>()
+                .FromInstance(_randomService)
+                .AsSingle();
+        }
+
+        private void BindPersistentProgressService()
+        {
+            _persistentProgress = new PersistentProgressService();
+            Container
+                .Bind<IPersistentProgressService>()
+                .FromInstance(_persistentProgress)
+                .AsSingle();
+        }
+
+        private void BindPersistentConfigService()
+        {
+            _persistentConfig = new PersistentConfigService()
+            {
+                ConfigReaders = ConfigReaders
+            };
+            
+            Container
+                .Bind<IPersistentConfigService>()
+                .FromInstance(_persistentConfig)
+                .AsSingle();
+        }
+
+        private void BindUIFactory()
+        {
+            _uiFactory = new UIFactory(_assetProvider, _staticData, _persistentProgress, _adsService, Container);
+            Container
+                .Bind<IUIFactory>()
+                .FromInstance(_uiFactory)
+                .AsSingle();
+        }
+
+        private void BindWindowService()
+        {
+            _windowService = new WindowService(_uiFactory);
+            Container
+                .Bind<IWindowService>()
+                .FromInstance(_windowService)
                 .AsSingle();
         }
 
@@ -211,6 +191,28 @@ namespace _1_Scripts.Infrastructure
                 .AsSingle();
             _audioService.Init();
         }
+
+        private void BindLocalizationService()
+        {
+            _localizationService = new LocalizationService(_staticData.ForConfig(), _analyticsService);
+            Register(_localizationService);
+            
+            Container
+                .Bind<ILocalizationService>()
+                .FromInstance(_localizationService)
+                .AsSingle();
+        }
+
+        private void BindParallaxService()
+        {
+            _parallaxService = new ParallaxService();
+            
+            Container
+                .Bind<IParallaxService>()
+                .FromInstance(_parallaxService)
+                .AsSingle();
+        }
+
         private static IInputService ChangeInputService() =>
             Application.isEditor
                 ? (IInputService) new StandaloneInputService()

@@ -7,10 +7,10 @@ namespace _1_Scripts.Infrastructure.Services.Ads
 {
     public class AdsService : IAdsService
     {
-        private const string ADRewardedId = "R-M-15937807-2";
+        private const string ADRewardedId = "R-M-20335197-2";
         private const string TestADRewardedId = "demo-rewarded-yandex";
         
-        private const string ADBannerId = "R-M-15937807-1";
+        private const string ADBannerId = "R-M-20335197-1";
         private const string TestADBannerId = "demo-banner-yandex";
             
         private BaseOnEvent<LoadLevelSignals>  _onLoadLevelSignals  = new BaseOnEvent<LoadLevelSignals>();

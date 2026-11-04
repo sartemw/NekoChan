@@ -13,34 +13,34 @@ MonoBehaviour:
   m_Name: AudioData
   m_EditorClassIdentifier: Assembly-CSharp::_Project.CodeBase.StaticData.AudioStaticData
   MainMenu:
-    _entity: {fileID: 11400000, guid: 217e42bb6d608434588c331c89118221, type: 2}
+    _entity: {fileID: 11400000, guid: 37c67c37eb909014c9723e543d0ad338, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   Game1:
-    _entity: {fileID: 11400000, guid: 1153169b97ecf164faddcba4fcd03f94, type: 2}
+    _entity: {fileID: 11400000, guid: eac7f449a1105804ca83a6116d022b7b, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   OpenWindow:
-    _entity: {fileID: 0}
+    _entity: {fileID: 11400000, guid: ae179ca152a9ccc46839b4d9676a82d9, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   GameMenuOpen:
-    _entity: {fileID: 0}
+    _entity: {fileID: 11400000, guid: f67bda9eb2b6de14cbc578b138d23a88, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   LoseLevel:
-    _entity: {fileID: 0}
+    _entity: {fileID: 11400000, guid: 6460e51862dfa824cb36b4ff8295b97c, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   Jump:
-    _entity: {fileID: 0}
+    _entity: {fileID: 11400000, guid: 10f027fdbe66ab441b8ea62c75827013, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   Pickup:
-    _entity: {fileID: 0}
+    _entity: {fileID: 11400000, guid: f67bda9eb2b6de14cbc578b138d23a88, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
   TakeDamage:
-    _entity: {fileID: 0}
+    _entity: {fileID: 11400000, guid: 1153169b97ecf164faddcba4fcd03f94, type: 2}
     ID: 0
     <DebugObject>k__BackingField: {fileID: 0}
