@@ -1,9 +1,12 @@
 ﻿using UnityEngine;
 
-[System.Serializable]
-public class Pool
+namespace _1_Scripts.Poller
 {
-	public int Size;
-	public string Tag;
-	public GameObject Prefab;
+	[System.Serializable]
+	public class Pool
+	{
+		public int Size;
+		public string Tag;
+		public GameObject Prefab;
+	}
 }

@@ -1,10 +1,11 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class NekoController : MonoBehaviour {
+namespace _1_Scripts.Persons
+{
+	public class NekoController : MonoBehaviour {
 
-	public Transform RespawnPoint;
+		public Transform RespawnPoint;
 
 	
+	}
 }

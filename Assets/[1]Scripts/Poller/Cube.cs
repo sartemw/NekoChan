@@ -1,15 +1,16 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class Cube : MonoBehaviour, IPooledObject {
+namespace _1_Scripts.Poller
+{
+	public class Cube : MonoBehaviour, IPooledObject {
 
-	// Use this for initialization
-	public void OnObjectSpawn() {
+		// Use this for initialization
+		public void OnObjectSpawn() {
 
-		//Здесь может быть реализация физики объекта
+			//Здесь может быть реализация физики объекта
+
+		}
+
 
 	}
-
-
 }

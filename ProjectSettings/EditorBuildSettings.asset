@@ -11,22 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/[0]Scene/GameScene1.unity
     guid: acbde19845fd81a4494851b210b98582
-  - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 337dd46cd3148274a806f11851810105,
+      type: 2}
+  m_UseUCBPForAssetBundles: 0

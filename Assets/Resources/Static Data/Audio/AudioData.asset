@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ada7e3b21094435a172c8d6fbdc386f, type: 3}
+  m_Name: AudioData
+  m_EditorClassIdentifier: Assembly-CSharp::_Project.CodeBase.StaticData.AudioStaticData
+  MainMenu:
+    _entity: {fileID: 11400000, guid: 217e42bb6d608434588c331c89118221, type: 2}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  Game1:
+    _entity: {fileID: 11400000, guid: 1153169b97ecf164faddcba4fcd03f94, type: 2}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  OpenWindow:
+    _entity: {fileID: 0}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  GameMenuOpen:
+    _entity: {fileID: 0}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  LoseLevel:
+    _entity: {fileID: 0}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  Jump:
+    _entity: {fileID: 0}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  Pickup:
+    _entity: {fileID: 0}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}
+  TakeDamage:
+    _entity: {fileID: 0}
+    ID: 0
+    <DebugObject>k__BackingField: {fileID: 0}

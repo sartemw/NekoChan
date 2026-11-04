@@ -1,18 +1,19 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class CubeSpawner : MonoBehaviour {
+namespace _1_Scripts.Poller
+{
+	public class CubeSpawner : MonoBehaviour {
 
-	ObjectPooler objectPooler;
+		ObjectPooler objectPooler;
 
-	void Start () {
-		objectPooler = ObjectPooler.Instance;
+		void Start () {
+			objectPooler = ObjectPooler.Instance;
+		}
+
+		private void FixedUpdate()
+		{
+			objectPooler.SpawnFromPool("Cube", transform.position, Quaternion.identity);
+		}
+
 	}
-
-	private void FixedUpdate()
-	{
-		objectPooler.SpawnFromPool("Cube", transform.position, Quaternion.identity);
-	}
-
 }
