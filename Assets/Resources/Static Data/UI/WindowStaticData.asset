@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::_1_Scripts.Infrastructure.StaticData.Windows.WindowStaticData
   Configs:
   - WindowId: 3
-    Template: {fileID: 0}
+    Template: {fileID: 1652195114491385022, guid: 916d2a92b70edf44f9a4655f67167869,
+      type: 3}

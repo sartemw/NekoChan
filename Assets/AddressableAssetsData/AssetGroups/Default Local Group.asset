@@ -15,24 +15,54 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: 314071c42c42ee44885e622e7803b5b2
   m_SerializeEntries:
-  - m_GUID: 7be5e8139d1a4554aa70c55a9148e6f8
-    m_Address: Neko
+  - m_GUID: 5d74215c27b046b4d977b4a28aa5cfda
+    m_Address: NekoSpawner
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 6148661601605794ba897f936c10fcf2
+    m_Address: UIRoot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 86455475d3966d344a2c0c103ed7cb0b
+    m_Address: LevelTransferTrigger
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 8f40eb7dec164ea4d89a1e19463ec35e
+    m_Address: SpawnPoint
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 9d4b59963ca4ab3499a79a22fdbee997
     m_Address: GrandMa
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: cd4dfef16b9342047b103d289406c6a6
-    m_Address: Player
+    m_Address: Hero
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: e04849faa4585b14eb46c98317f8556d
+    m_Address: Hud
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 342d696634e068044afb2f64949a2541, type: 2}
   m_SchemaSet:
     m_Schemas:
     - {fileID: 11400000, guid: 8bee4913567c9314ea02276501eccff1, type: 2}
     - {fileID: 11400000, guid: 81636f61f26f14b41b8a99a6a88ba10a, type: 2}
+    m_SchemaDisplayOrder: []
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

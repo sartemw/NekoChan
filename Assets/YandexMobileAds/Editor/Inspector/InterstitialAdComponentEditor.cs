@@ -2,7 +2,7 @@
 using UnityEngine;
 
 [CustomEditor(typeof(InterstitialAdComponent))]
-public class InterstitialAdComponentEditor : Editor
+public class InterstitialAdComponentEditor : UnityEditor.Editor
 {
     SerializedProperty adName;
     SerializedProperty adUnitIdAndroid;

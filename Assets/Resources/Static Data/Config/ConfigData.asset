@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: ConfigData
   m_EditorClassIdentifier: Assembly-CSharp::_Project.CodeBase.StaticData.ConfigStaticData
   IsDebug: 1
-  Sound: 1
+  Sound: 0
   Language: ru
+  StartScene: 1

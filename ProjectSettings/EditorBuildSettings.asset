@@ -6,12 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/[0]Scene/GameOver.unity
-    guid: fad0a691826d761418cffc46001309dc
+    path: Assets/Scene/Initial.unity
+    guid: a73b5eae416e5e44692822ddcba50bca
   - enabled: 1
-    path: Assets/[0]Scene/GameScene1.unity
+    path: Assets/Scene/MainMenu.unity
+    guid: 4e101797ebe6a6e43b9425a40f9dd8a7
+  - enabled: 1
+    path: Assets/Scene/0-1.unity
     guid: acbde19845fd81a4494851b210b98582
+  - enabled: 1
+    path: Assets/Scene/GameOver.unity
+    guid: fad0a691826d761418cffc46001309dc
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 337dd46cd3148274a806f11851810105,
+      type: 2}
+    com.unity.localization.settings: {fileID: 11400000, guid: 2c02dd068cc694745b8b295a78e08019,
       type: 2}
   m_UseUCBPForAssetBundles: 0

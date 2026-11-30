@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26a28a6feec1484aa1c04daa3a58b39d, type: 3}
+  m_Name: 0-1
+  m_EditorClassIdentifier: Assembly-CSharp::_1_Scripts.Infrastructure.StaticData.LevelStaticData
+  Cutscene: 0
+  LevelKey: 0-1
+  EnemySpawners:
+  - Id: 0-1_82963c93-c5c9-43b7-89bd-d21ef4e2ce29
+    MonsterTypeId: 1
+    Position: {x: -8.1, y: 2.5, z: 0}
+  - Id: 0-1_941e2915-17de-4bf9-a80f-d17f3b65e00e
+    MonsterTypeId: 0
+    Position: {x: -8.1, y: -4.7, z: 0}
+  - Id: 0-1_cb48b8a4-be75-4c3c-b3b8-45fde6723a29
+    MonsterTypeId: 1
+    Position: {x: 8, y: -4.7, z: 0}
+  - Id: 0-1_577597d4-7e3e-4667-a2f8-702e3f922ed3
+    MonsterTypeId: 1
+    Position: {x: -8, y: -2.3, z: 0}
+  - Id: 0-1_56d03c51-5c8b-460a-88f1-d5cd152016b1
+    MonsterTypeId: 0
+    Position: {x: 8, y: -4.7, z: 0}
+  - Id: 0-1_330c4313-486e-4d29-afcd-520bea0b04b9
+    MonsterTypeId: 0
+    Position: {x: 8, y: 0.1, z: 0}
+  - Id: 0-1_c2808cb2-bc6a-4f20-84ec-3c9cba6a7381
+    MonsterTypeId: 1
+    Position: {x: 8, y: 0.1, z: 0}
+  - Id: 0-1_6392ae7e-0e52-492a-a22a-b0adefed1657
+    MonsterTypeId: 1
+    Position: {x: 8, y: -2.3, z: 0}
+  - Id: 0-1_e75942f1-db49-4c36-8b94-0217e3b5ad2f
+    MonsterTypeId: 0
+    Position: {x: -8, y: -2.3, z: 0}
+  - Id: 0-1_e8d36060-526d-46d9-84f7-032544e486e5
+    MonsterTypeId: 0
+    Position: {x: -8.1, y: 2.5, z: 0}
+  - Id: 0-1_2d965856-277c-4aed-ac76-060aa075b1e7
+    MonsterTypeId: 1
+    Position: {x: 8, y: 2.5, z: 0}
+  - Id: 0-1_db8eabcf-ec47-4c18-b283-62bc50eaa846
+    MonsterTypeId: 0
+    Position: {x: 8, y: -2.3, z: 0}
+  - Id: 0-1_6b466135-4855-4dfa-aaf5-669afa6c0ea4
+    MonsterTypeId: 1
+    Position: {x: -8.1, y: 0.1, z: 0}
+  - Id: 0-1_fbe880f3-f3a3-45b4-b9d6-edbdb329735f
+    MonsterTypeId: 1
+    Position: {x: -8.1, y: -4.7, z: 0}
+  - Id: 0-1_e8075f93-dc34-4a05-b968-3980266e4a00
+    MonsterTypeId: 0
+    Position: {x: 8, y: 2.5, z: 0}
+  - Id: 0-1_3cb7a05a-b37a-4f53-8634-4456b75edc20
+    MonsterTypeId: 0
+    Position: {x: -8.1, y: 0.1, z: 0}
+  InitialHeroPosition: {x: -0.1, y: -4.68, z: 0}
+  LevelTransfer:
+    TransferTo: MainMenu
+    Position: {x: 0, y: -9.58, z: 0}
+  Music: 
+  IsCompleted: 0
+  IsBossFight: 0

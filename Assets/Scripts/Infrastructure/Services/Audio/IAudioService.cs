@@ -1,0 +1,16 @@
+﻿using Ami.BroAudio;
+using Infrastructure.Services.PersistentConfig;
+
+namespace Infrastructure.Services.Audio
+{
+    public interface IAudioService: IService, ISavedConfig
+    {
+        public void Init();
+        public void PlayLevelMusic(SoundID music);
+        public void PlayOpenWindow();
+        public void PlayGameMenuOpen();
+        public void PlayJump();
+        public void PlayPickup();
+        public void PlayLoseLevel();
+    }
+}

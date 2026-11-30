@@ -45,7 +45,7 @@ namespace YandexMobileAds.Platforms.Android
         public void LoadAd(AdRequest request)
         {
             if (request == null) {
-                onAdFailedToLoad(Constants.AdRequestIsNullErrorMessage);
+                onAdFailedToLoad(YandexMobileAds.Common.Constants.AdRequestIsNullErrorMessage);
                 return;
             }
 

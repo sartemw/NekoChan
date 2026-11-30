@@ -3,7 +3,7 @@ using UnityEngine;
 using YandexMobileAds;
 
 [CustomEditor(typeof(AppOpenAdComponent))]
-public class AppOpenAdComponentEditor : Editor
+public class AppOpenAdComponentEditor : UnityEditor.Editor
 {
     SerializedProperty adName;
     SerializedProperty adUnitIdAndroid;

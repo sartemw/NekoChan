@@ -2,7 +2,7 @@
 using UnityEngine;
 
 [CustomEditor(typeof(BannerComponent))]
-public class BannerComponentEditor : Editor
+public class BannerComponentEditor : UnityEditor.Editor
 {
     SerializedProperty bannerType;
     SerializedProperty adUnitIdAndroid;

@@ -1,13 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Visual Studio 2010
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{79142828-0c5f-9452-8591-f30b408f1b3c}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject", "Zenject.csproj", "{e14bcf19-9d75-6fc2-bb60-50ebab192544}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniRx", "UniRx.csproj", "{7277089f-8d52-aaca-aa3b-878004553c18}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zenject-IntegrationTests-Editor", "Zenject-IntegrationTests-Editor.csproj", "{f1d4ae39-c691-db7f-f404-16f5bcaa2761}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{79142828-0c5f-9452-8591-f30b408f1b3c}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BroAudioEditor", "BroAudioEditor.csproj", "{dc0094cd-48fc-693b-4736-dead31d1e9ea}"
 EndProject
@@ -42,14 +42,14 @@ Global
 		Debug|Any CPU = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{79142828-0c5f-9452-8591-f30b408f1b3c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{79142828-0c5f-9452-8591-f30b408f1b3c}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{e14bcf19-9d75-6fc2-bb60-50ebab192544}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{e14bcf19-9d75-6fc2-bb60-50ebab192544}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7277089f-8d52-aaca-aa3b-878004553c18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{7277089f-8d52-aaca-aa3b-878004553c18}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{f1d4ae39-c691-db7f-f404-16f5bcaa2761}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{f1d4ae39-c691-db7f-f404-16f5bcaa2761}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79142828-0c5f-9452-8591-f30b408f1b3c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79142828-0c5f-9452-8591-f30b408f1b3c}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{dc0094cd-48fc-693b-4736-dead31d1e9ea}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{dc0094cd-48fc-693b-4736-dead31d1e9ea}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{c6f7f188-a1b7-b5cf-7f52-e80b024352d6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU

@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 5ec97762c925f8344b42c195787ac27c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6145309709457254613
+    second: Girl_Animation_0
+  - first:
+      213: 2517136647840228864
+    second: Girl_Animation_1
+  - first:
+      213: -7206440391178485774
+    second: Girl_Animation_2
+  - first:
+      213: 373902808499323147
+    second: Girl_Animation_3
+  - first:
+      213: 8533543900395760321
+    second: Girl_Animation_4
+  - first:
+      213: -4041133929394174313
+    second: Girl_Animation_5
+  - first:
+      213: -9221230938746668468
+    second: Girl_Animation_6
+  - first:
+      213: 4059161603481938683
+    second: Girl_Animation_7
+  - first:
+      213: 1353495793021240217
+    second: Girl_Animation_8
+  - first:
+      213: -236820719027753365
+    second: Girl_Animation_9
+  - first:
+      213: 4854176901848973958
+    second: Girl_Animation_10
+  - first:
+      213: -5101496256636963934
+    second: Girl_Animation_11
+  - first:
+      213: 1739641548183855720
+    second: Girl_Animation_12
+  - first:
+      213: -7905939065414080758
+    second: Girl_Animation_13
+  - first:
+      213: 4046316533979354090
+    second: Girl_Animation_14
+  - first:
+      213: 2537829268663497637
+    second: Girl_Animation_15
+  - first:
+      213: -2444059528908048134
+    second: Girl_Animation_16
+  - first:
+      213: 1319060568001869822
+    second: Girl_Animation_17
+  - first:
+      213: 980180945179620772
+    second: Girl_Animation_18
+  - first:
+      213: 4062684086158152935
+    second: Girl_Animation_19
+  - first:
+      213: -221361238474016792
+    second: Girl_Animation_20
+  - first:
+      213: -2095334960015914918
+    second: Girl_Animation_21
+  - first:
+      213: 7189779961299383037
+    second: Girl_Animation_22
+  - first:
+      213: 4398902725461263192
+    second: Girl_Animation_23
+  - first:
+      213: -4808876386934648116
+    second: Girl_Animation_24
+  - first:
+      213: 1490368169362173402
+    second: Girl_Animation_25
+  - first:
+      213: 6694152733144214997
+    second: Girl_Animation_26
+  - first:
+      213: -7950411328970382562
+    second: Girl_Animation_27
+  - first:
+      213: 1537260078359269685
+    second: Girl_Animation_28
+  - first:
+      213: 2227933465618396303
+    second: Girl_Animation_29
+  - first:
+      213: -3533212062318236580
+    second: Girl_Animation_30
+  - first:
+      213: 3308117072037245277
+    second: Girl_Animation_31
+  - first:
+      213: 4228771225984255282
+    second: Girl_Animation_32
+  - first:
+      213: 3821457971695325237
+    second: Girl_Animation_33
+  - first:
+      213: -1284223719331863320
+    second: Girl_Animation_34
+  - first:
+      213: -9105317335671004314
+    second: Girl_Animation_35
+  - first:
+      213: -7650687366514974483
+    second: Girl_Animation_36
+  - first:
+      213: 8134933048305248126
+    second: Girl_Animation_37
+  - first:
+      213: -5623602949274192510
+    second: Girl_Animation_38
+  - first:
+      213: -5031490401465796006
+    second: Girl_Animation_39
+  - first:
+      213: 6755662304320366408
+    second: Girl_Animation_40
+  - first:
+      213: -6678994347974698642
+    second: Girl_Animation_41
+  - first:
+      213: 2767024262479373205
+    second: Girl_Animation_42
+  - first:
+      213: -4881418305838810516
+    second: Girl_Animation_43
+  - first:
+      213: -7875912840226401729
+    second: Girl_Animation_44
+  - first:
+      213: -6316983523495683629
+    second: Girl_Animation_45
+  - first:
+      213: -3681617001515017775
+    second: Girl_Animation_46
+  - first:
+      213: -2900114319341222390
+    second: Girl_Animation_47
+  - first:
+      213: -6571532994656851722
+    second: Girl_Animation_48
+  - first:
+      213: -5744408179574131989
+    second: Girl_Animation_49
+  - first:
+      213: 1651228153061029823
+    second: Girl_Animation_50
+  - first:
+      213: -7125993903829309905
+    second: Girl_Animation_51
+  - first:
+      213: -4095634006973066974
+    second: Girl_Animation_52
+  - first:
+      213: 2441495496454536842
+    second: Girl_Animation_53
+  - first:
+      213: -2823292036570192948
+    second: Girl_Animation_54
+  - first:
+      213: -5459836426929901753
+    second: Girl_Animation_55
+  - first:
+      213: 8871123889683873035
+    second: Girl_Animation_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Girl_run_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 397
+        width: 19
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00662a1e17aaee220800000000000000
+      internalID: 2517136647840228864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 397
+        width: 21
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff77c445a49dfb90800000000000000
+      internalID: -7206440391178485774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 399
+        width: 28
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b018f119f9e503500800000000000000
+      internalID: 373902808499323147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 397
+        width: 26
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca6a4af6fc3d6670800000000000000
+      internalID: 8533543900395760321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_5
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 397
+        width: 22
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7968ea02a120be7c0800000000000000
+      internalID: -4041133929394174313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_6
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 397
+        width: 23
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ab920415b970080800000000000000
+      internalID: -9221230938746668468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_7
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 399
+        width: 27
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa2275d8f9055830800000000000000
+      internalID: 4059161603481938683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_8
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 397
+        width: 26
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993440ca04598c210800000000000000
+      internalID: 1353495793021240217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_9
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 397
+        width: 24
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ee5ee8fc4a6bcf0800000000000000
+      internalID: -236820719027753365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_10
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 397
+        width: 24
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6824d977c208d5340800000000000000
+      internalID: 4854176901848973958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_turn_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 335
+        width: 20
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862620465c2742810800000000000000
+      internalID: 1739641548183855720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_13
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 335
+        width: 22
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a072c16be46784290800000000000000
+      internalID: -7905939065414080758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 334
+        width: 23
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae311a80377672830800000000000000
+      internalID: 4046316533979354090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_death_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 277
+        width: 19
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8f681cec4f41ed0800000000000000
+      internalID: -2444059528908048134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 277
+        width: 25
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7f9f0199e3e4210800000000000000
+      internalID: 1319060568001869822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_18
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 277
+        width: 24
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5b90d506d4a9d00800000000000000
+      internalID: 980180945179620772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 277
+        width: 24
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4d61eb6ad816830800000000000000
+      internalID: 4062684086158152935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_20
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 277
+        width: 19
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e737bd50219decf0800000000000000
+      internalID: -221361238474016792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 277
+        width: 18
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a584bc694ffdbe2e0800000000000000
+      internalID: -2095334960015914918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 277
+        width: 18
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2b87e18ca37c360800000000000000
+      internalID: 7189779961299383037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_23
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 277
+        width: 19
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853cd90f8ba0c0d30800000000000000
+      internalID: 4398902725461263192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_24
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 277
+        width: 19
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc21ff39760734db0800000000000000
+      internalID: -4808876386934648116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_25
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 231
+        width: 19
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adda16724f9dea410800000000000000
+      internalID: 1490368169362173402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 231
+        width: 19
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd6543917866ec50800000000000000
+      internalID: 6694152733144214997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_27
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 231
+        width: 19
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13aa76f4077aa190800000000000000
+      internalID: -7950411328970382562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_28
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 231
+        width: 19
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5315ef185e1755510800000000000000
+      internalID: 1537260078359269685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_29
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 231
+        width: 18
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84b361dea53bee10800000000000000
+      internalID: 2227933465618396303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_30
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 231
+        width: 19
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c656d595287fec0800000000000000
+      internalID: -3533212062318236580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_31
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 231
+        width: 19
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d517f2a23fac8ed20800000000000000
+      internalID: 3308117072037245277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_32
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 231
+        width: 20
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2354f29660d9faa30800000000000000
+      internalID: 4228771225984255282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_33
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 231
+        width: 21
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5301cfe37cb880530800000000000000
+      internalID: 3821457971695325237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_34
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 186
+        width: 24
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4e715d4558d2ee0800000000000000
+      internalID: -1284223719331863320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_35
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 186
+        width: 26
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663af10102a63a180800000000000000
+      internalID: -9105317335671004314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_36
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 186
+        width: 28
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de06e4f006c43d590800000000000000
+      internalID: -7650687366514974483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_37
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 186
+        width: 29
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77e1d7b18615e070800000000000000
+      internalID: 8134933048305248126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_38
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 186
+        width: 29
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2853caaa9e2f4f1b0800000000000000
+      internalID: -5623602949274192510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_39
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 186
+        width: 29
+        height: 12
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5af7d9432e8c2ab0800000000000000
+      internalID: -5031490401465796006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_jump_41
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 126
+        width: 23
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69502007027f43a0800000000000000
+      internalID: -6678994347974698642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_42
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 126
+        width: 23
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59368f908e1766620800000000000000
+      internalID: 2767024262479373205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_43
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 126
+        width: 23
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a7368e9e7b14cb0800000000000000
+      internalID: -4881418305838810516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_fall_45
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 62
+        width: 24
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d95b0644f09558a0800000000000000
+      internalID: -6316983523495683629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_46
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 63
+        width: 25
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d998a9d7d448ecc0800000000000000
+      internalID: -3681617001515017775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_47
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 62
+        width: 24
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0684ab5469b0c7d0800000000000000
+      internalID: -2900114319341222390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_48
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 62
+        width: 24
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f828bf0f893dc4a0800000000000000
+      internalID: -6571532994656851722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 62
+        width: 24
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2b2a32233c740b0800000000000000
+      internalID: -5744408179574131989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_idle_51
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1
+        width: 19
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26a7a2bc426b1d90800000000000000
+      internalID: -7125993903829309905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_52
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1
+        width: 18
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2215c5cf1926927c0800000000000000
+      internalID: -4095634006973066974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_53
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1
+        width: 21
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e73eae73fe1e120800000000000000
+      internalID: 2441495496454536842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_54
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1
+        width: 23
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc36b07e9d6a1d8d0800000000000000
+      internalID: -2823292036570192948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_55
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1
+        width: 22
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fea1972b3ca34b0800000000000000
+      internalID: -5459836426929901753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Girl_Animation_56
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1
+        width: 20
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0db61b2d209c1b70800000000000000
+      internalID: 8871123889683873035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 985727078fe85484bbeeff80a75021ce
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Girl_Animation_0: 6145309709457254613
+      Girl_Animation_10: 4854176901848973958
+      Girl_Animation_11: -5101496256636963934
+      Girl_Animation_13: -7905939065414080758
+      Girl_Animation_14: 4046316533979354090
+      Girl_Animation_15: 2537829268663497637
+      Girl_Animation_17: 1319060568001869822
+      Girl_Animation_18: 980180945179620772
+      Girl_Animation_19: 4062684086158152935
+      Girl_Animation_2: -7206440391178485774
+      Girl_Animation_20: -221361238474016792
+      Girl_Animation_21: -2095334960015914918
+      Girl_Animation_22: 7189779961299383037
+      Girl_Animation_23: 4398902725461263192
+      Girl_Animation_24: -4808876386934648116
+      Girl_Animation_25: 1490368169362173402
+      Girl_Animation_26: 6694152733144214997
+      Girl_Animation_27: -7950411328970382562
+      Girl_Animation_28: 1537260078359269685
+      Girl_Animation_29: 2227933465618396303
+      Girl_Animation_3: 373902808499323147
+      Girl_Animation_30: -3533212062318236580
+      Girl_Animation_31: 3308117072037245277
+      Girl_Animation_32: 4228771225984255282
+      Girl_Animation_33: 3821457971695325237
+      Girl_Animation_34: -1284223719331863320
+      Girl_Animation_35: -9105317335671004314
+      Girl_Animation_36: -7650687366514974483
+      Girl_Animation_37: 8134933048305248126
+      Girl_Animation_38: -5623602949274192510
+      Girl_Animation_39: -5031490401465796006
+      Girl_Animation_4: 8533543900395760321
+      Girl_Animation_40: 6755662304320366408
+      Girl_Animation_42: 2767024262479373205
+      Girl_Animation_43: -4881418305838810516
+      Girl_Animation_44: -7875912840226401729
+      Girl_Animation_46: -3681617001515017775
+      Girl_Animation_47: -2900114319341222390
+      Girl_Animation_48: -6571532994656851722
+      Girl_Animation_49: -5744408179574131989
+      Girl_Animation_5: -4041133929394174313
+      Girl_Animation_50: 1651228153061029823
+      Girl_Animation_52: -4095634006973066974
+      Girl_Animation_53: 2441495496454536842
+      Girl_Animation_54: -2823292036570192948
+      Girl_Animation_55: -5459836426929901753
+      Girl_Animation_56: 8871123889683873035
+      Girl_Animation_6: -9221230938746668468
+      Girl_Animation_7: 4059161603481938683
+      Girl_Animation_8: 1353495793021240217
+      Girl_Animation_9: -236820719027753365
+      Girl_death_16: -2444059528908048134
+      Girl_fall_45: -6316983523495683629
+      Girl_idle_51: -7125993903829309905
+      Girl_jump_41: -6678994347974698642
+      Girl_run_1: 2517136647840228864
+      Girl_turn_12: 1739641548183855720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
