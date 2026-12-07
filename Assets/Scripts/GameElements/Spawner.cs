@@ -18,8 +18,6 @@ namespace GameElements
 		[SerializeField] private GameObject _neko;
 		[SerializeField] private GameObject _enemy;
 
-		private PlayerEvent _playerEvent;
-
 		//подъем уровня сложности.
 		private int _pickupNekos = 0;
 
@@ -36,14 +34,14 @@ namespace GameElements
 	
 		private void Start()
 		{
-			_playerEvent = GetComponent<PublicContainer>().PlayerEvent;
+			//_playerEvent = GetComponent<WallTeleportContainer>().PlayerEvent;
 			if (NekoCounts > _nekoSpawnPoits.Count || EnemyCounts > _enemySpawnPoits.Count)
 				throw new ArgumentOutOfRangeException("Значение возможных объектов не должно быть больше спаун поинтов");
 			_commonEnemySpawnPoints = _enemySpawnPoits.Count;
 			_commonNekoSpawnPoints = _nekoSpawnPoits.Count;
 
 			// подписываемся / отписываемся на/с событие	
-			_playerEvent.OnCollected.AddListener(NewSpawn);
+			//_playerEvent.OnCollected.AddListener(NewSpawn);
 
 			StartCoroutine("SpawnNeko");
 			StartCoroutine("SpawnEnemy");
@@ -51,7 +49,7 @@ namespace GameElements
 	
 		void OnDisable()
 		{
-			_playerEvent.OnCollected.RemoveListener(NewSpawn);
+			//_playerEvent.OnCollected.RemoveListener(NewSpawn);
 		}
 
 		//Если список котов меньше максимально возможного, то

@@ -83,8 +83,8 @@ namespace Infrastructure.States
       await InitGameWorld();
       
       InformProgressReaders();
-
       
+      _gameFactory.SetupHero();
       
       _stateMachine.Enter<GameLoopState>();
     }
@@ -118,14 +118,13 @@ namespace Infrastructure.States
         Music = levelData.Music
       });
 
-      CameraFollow(hero);
+      //CameraFollow(hero);
     }
 
     private async Task InitSpawners(LevelStaticData levelStaticData)
     {
       foreach (EnemySpawnerStaticData spawnerData in levelStaticData.EnemySpawners)
         await _gameFactory.CreateEnemySpawner(spawnerData.Id, spawnerData.Position, spawnerData.MonsterTypeId, levelStaticData.Cutscene);
-      
     }
 
     private async Task InitLootPieces()
@@ -157,9 +156,8 @@ namespace Infrastructure.States
 
     private void CameraFollow(GameObject hero)
     {
-      if (Camera.main != null) 
-        Debug.Log("CameraFollow");
-        //Camera.main.GetComponent<CameraFollow>().Follow(hero);
+        if (Camera.main != null) 
+          Camera.main.GetComponent<CameraFollow>().Follow(hero);
     }
   }
 }

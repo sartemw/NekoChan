@@ -2,37 +2,30 @@
 
 namespace GameElements
 {
-	public class WallTeleport : MonoBehaviour {
-
-	
-		private Collider2D _oppositetWall;
-		Vector2 _max;
-
-		[SerializeField] private float _stepPlayer = 1;
-
-		void Start () {
-			if (gameObject.name == "WallLeft")
-			{
-				_oppositetWall = transform.parent.parent.GetComponent<PublicContainer>().RightWall;
-				_stepPlayer *= -1;
-			}
-
-			if (gameObject.name == "WallRight")
-			{
-				_oppositetWall = transform.parent.parent.GetComponent<PublicContainer>().LeftWall;
-			}
+	public class WallTeleport : MonoBehaviour 
+	{
+		public WallType WallType;
+		public Collider2D OppositetWall;
+		public float StepPlayer = 1;
 		
-			_max = Camera.main.ViewportToWorldPoint(new Vector2(1, 1));
-		}
-
+		private Vector2 _max;
+		
 		private void OnTriggerEnter2D(Collider2D collision)
 		{
-			if (collision.tag == "Player" && (gameObject.name == "WallLeft" || gameObject.name == "WallRight"))
+			_max = Camera.main.ViewportToWorldPoint(new Vector2(1, 1));
+
+			if (collision.tag == "Player" && (WallType == WallType.Left || WallType == WallType.Right))
 			{
-				collision.gameObject.transform.position = new Vector2(_oppositetWall.transform.position.x + _stepPlayer, collision.gameObject.transform.position.y);
+				collision.gameObject.transform.position = new Vector2(OppositetWall.transform.position.x + StepPlayer, collision.gameObject.transform.position.y);
 			}
 			else collision.gameObject.transform.position = new Vector2(collision.gameObject.transform.position.x, _max.y);
 		}
+	}
 
+	public enum WallType
+	{
+		Left,
+		Right,
+		Under
 	}
 }

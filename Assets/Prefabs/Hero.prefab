@@ -16,8 +16,8 @@ GameObject:
   - component: {fileID: -6495485817494025129}
   - component: {fileID: -4322096627574737912}
   - component: {fileID: -5816873196600981375}
-  - component: {fileID: 5166127138347177230}
   - component: {fileID: 2025976934534129730}
+  - component: {fileID: 5166127138347177230}
   m_Layer: 0
   m_Name: Hero
   m_TagString: Player
@@ -213,6 +213,7 @@ MonoBehaviour:
   MovementSpeed: 1
   JumpForce: 0
   SlowSpeed: 1.5
+  _fallThreshold: 0.1
 --- !u!114 &-4322096627574737912
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -242,19 +243,6 @@ MonoBehaviour:
   Animator: {fileID: -4322096627574737912}
   HeroCollider: {fileID: 61883406863639008}
   AttackDistance: 1
---- !u!114 &5166127138347177230
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1517159686313008}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ae423521371d404e927255b5e4160583, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Hero.HeroHealth
-  Animator: {fileID: -4322096627574737912}
 --- !u!114 &2025976934534129730
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -272,6 +260,19 @@ MonoBehaviour:
   Attack: {fileID: -5816873196600981375}
   Animator: {fileID: -4322096627574737912}
   DeathFx: {fileID: 3789382973168137870}
+--- !u!114 &5166127138347177230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1517159686313008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae423521371d404e927255b5e4160583, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hero.HeroHealth
+  Animator: {fileID: -4322096627574737912}
 --- !u!1 &3789382973168137870
 GameObject:
   m_ObjectHideFlags: 0

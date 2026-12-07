@@ -60,28 +60,6 @@ namespace Infrastructure.Factory
       //await _assets.Load<GameObject>(AssetAddress.HeroPath);
     }
 
-    public async Task<GameObject> CreateHero(Vector3 at)
-    {
-      HeroGameObject = await InstantiateRegisteredAsync(AssetAddress.Hero, at);
-      HeroStaticData heroStaticData = _staticData.ForHero(HeroTypeId.NekoChan);
-      
-      HeroMove heroMove = HeroGameObject.GetComponent<HeroMove>();
-      heroMove.Construct(_inputService, heroStaticData.MoveSpeed, heroStaticData.JumpForce);
-      
-      // HeroAttack heroAttack = HeroGameObject.GetComponent<HeroAttack>();
-      // heroAttack.Construct(_inputService);
-      // heroAttack.AttackDistance = heroStaticData.EffectiveDistance;
-
-      HeroHealth heroHealth = HeroGameObject.GetComponent<HeroHealth>();
-      heroHealth.Construct(_stateMachine, _diContainer.Resolve<IAudioService>());
-
-      _parallaxService.Initialize(HeroGameObject.transform);
-        
-      _inputService.Initialize(HeroGameObject.transform);
-      
-      return HeroGameObject;
-    }
-
     public async Task CreateLevelTransfer(Vector3 at)
     {
       GameObject prefab = await InstantiateRegisteredAsync(AssetAddress.LevelTransferTrigger, at);
@@ -93,7 +71,7 @@ namespace Infrastructure.Factory
       levelTransfer.GetComponent<BoxCollider2D>().enabled = false;
     }
 
-   public async Task<GameObject> CreateHud()
+    public async Task<GameObject> CreateHud()
     {
       GameObject hud = await InstantiateRegisteredAsync(AssetAddress.Hud);
       
@@ -116,7 +94,32 @@ namespace Infrastructure.Factory
 
       return lootPiece;
     }
-    
+
+    //SetupHero(_staticData.ForHero(HeroTypeId.NekoChan));
+    public async Task<GameObject> CreateHero(Vector3 at) => 
+      HeroGameObject = await InstantiateRegisteredAsync(AssetAddress.Hero, at);
+
+    public void SetupHero()
+    {
+      HeroStaticData heroStaticData = _staticData.ForHero(HeroTypeId.NekoChan);
+      HeroMove heroMove = HeroGameObject.GetComponent<HeroMove>();
+      heroMove.Construct(_inputService, heroStaticData.MoveSpeed, heroStaticData.JumpForce);
+      
+      // HeroAttack heroAttack = HeroGameObject.GetComponent<HeroAttack>();
+      // heroAttack.Construct(_inputService);
+      // heroAttack.AttackDistance = heroStaticData.EffectiveDistance;
+
+      HeroHealth heroHealth = HeroGameObject.GetComponent<HeroHealth>();
+      heroHealth.Construct(_stateMachine, _diContainer.Resolve<IAudioService>());
+      
+      heroHealth.Current = heroStaticData.Hp;
+      heroHealth.Max = heroStaticData.Hp;
+
+      _parallaxService.Initialize(HeroGameObject.transform);
+        
+      _inputService.Initialize(HeroGameObject.transform);
+    }
+
     public async Task<GameObject> CreateMonster(MonsterTypeId typeId, Transform parent)
     {
       MonsterStaticData monsterData = _staticData.ForMonster(typeId);

@@ -1,12 +1,12 @@
 using Infrastructure.Logic;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace Infrastructure.UI.Elements
 {
   public class ActorUI : MonoBehaviour
   {
     public HpBar HpBar;
-
     private IHealth _health;
 
     public void Construct(IHealth health)
@@ -31,9 +31,12 @@ namespace Infrastructure.UI.Elements
 
     private void UpdateHpBar()
     {
-      Debug.Log("UpdateHpBar");
-      //HpBar.SetValue(_health.Current, _health.Max);
+      HpBar.SetValue(_health.Current, _health.Max);
     }
 
+    public void TestButtonClick()
+    {
+      _health.TakeDamage(1);
+    }
   }
 }

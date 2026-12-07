@@ -61,7 +61,6 @@ namespace Hero
      {
        if(Current <= 0)
          return;
-       
        Current -= damage;
        Animator.PlayHit();
      }

@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using GameElements;
 using UnityEngine;
 
 namespace Infrastructure.StaticData
@@ -14,5 +15,6 @@ namespace Infrastructure.StaticData
     public string Music;
     public bool IsCompleted;
     public bool IsBossFight;
+    
   }
 }

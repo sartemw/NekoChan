@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using GameElements;
 using Infrastructure.AssetManagement;
 using Infrastructure.Logic.Curtain;
 using Infrastructure.Services.Ads;
@@ -15,6 +16,7 @@ using Infrastructure.Services.StaticData;
 using Infrastructure.States;
 using Infrastructure.UI.Services.Factory;
 using Infrastructure.UI.Services.Windows;
+using Persons;
 using UnityEngine;
 using Zenject;
 
@@ -41,6 +43,7 @@ namespace Infrastructure
         private ILocalizationService _localizationService;
         private IPersistentConfigService _persistentConfig;
         private IParallaxService _parallaxService;
+        private IWallTeleportContainer _wallTeleportContainer;
 
         private IGameStatusService _gameStatusService;
 
@@ -62,6 +65,8 @@ namespace Infrastructure
             BindAudioService();
             BindLocalizationService();
             BindParallaxService();
+
+            BindWallTeleportContainer();
         }
 
         private void BindBootstrapInstaller()
@@ -221,6 +226,16 @@ namespace Infrastructure
         #endregion
 
 
+        private void BindWallTeleportContainer()
+        {
+            _wallTeleportContainer = new WallTeleportContainer();
+            
+            Container
+                .Bind<IWallTeleportContainer>()
+                .FromInstance(_wallTeleportContainer)
+                .AsSingle();
+        }
+
         public void Initialize() =>
             CreateGame();
 
@@ -233,7 +248,7 @@ namespace Infrastructure
 
             _game.StateMachine.Enter<BootstrapState>();
         }
-        
+
         private void Register(ISavedConfigReader configReader) => 
             ConfigReaders.Add(configReader);
     }

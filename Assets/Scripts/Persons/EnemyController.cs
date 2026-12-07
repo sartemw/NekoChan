@@ -3,28 +3,25 @@
 namespace Persons
 {
 	public class EnemyController : MonoBehaviour {
+		private const string Board = "Board";
+		private const string Enemy = "Enemy";
 
 		public Transform RespawnPoint;
 
 		private float _directional = 1;
 
-		private void FixedUpdate()
-		{
+		private void FixedUpdate() =>
 			transform.Translate(_directional * Time.deltaTime, 0, 0);
-		}
 
-		private void OnTriggerExit2D(Collider2D collision)
-		{
-			if (collision.gameObject.tag == "Board")
-			{
-				_directional *= -1;
-			}
-		}
+		private void OnTriggerExit2D(Collider2D collision) => 
+			RewertsMove(collision, Board);
 
-		private void OnCollisionEnter2D(Collision2D collision)
+		private void OnTriggerEnter2D(Collider2D collision) =>
+			RewertsMove(collision, Enemy);
+
+		private void RewertsMove(Collider2D collision, string tag)
 		{
-			if( collision.gameObject.tag == "Enemy")
-				_directional *= -1;
+			if (collision.gameObject.CompareTag(tag)) _directional *= -1;
 		}
 	}
 }

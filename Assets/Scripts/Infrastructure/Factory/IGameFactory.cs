@@ -21,5 +21,6 @@ namespace Infrastructure.Factory
     void Cleanup();
     Task WarmUp();
     Task CreateLevelTransfer(Vector3 at);
+    void SetupHero();
   }
 }

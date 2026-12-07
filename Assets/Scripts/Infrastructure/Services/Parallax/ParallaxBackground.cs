@@ -7,11 +7,11 @@ namespace Infrastructure.Services.Parallax
         public Transform Hero;
         public Transform[] Layer_Objects;
         public float[] Layer_Speed;
-
+        public float SmoothTime = 0.15f;
 
         private Vector2 direction = new Vector2(0, 0);
         private Vector3 tempPosition = new Vector2(0, 0);
-        
+        private Vector3 _velocitie;
         public void Initialize(Transform heroTransform)
         {
             Hero = heroTransform;
@@ -40,7 +40,12 @@ namespace Infrastructure.Services.Parallax
                     Layer_Speed[i] * direction.y,
                     0);
                 movement *= Time.deltaTime;
-                Layer_Objects[i].Translate(movement);
+                //Layer_Objects[i].Translate(movement);
+                Layer_Objects[i].position = Vector3.SmoothDamp(
+                    Layer_Objects[i].position,
+                    movement,
+                    ref _velocitie,
+                    SmoothTime);
             }
         }
     }

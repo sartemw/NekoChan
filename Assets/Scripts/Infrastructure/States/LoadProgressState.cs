@@ -4,6 +4,7 @@ using Infrastructure.Services.PersistentProgress;
 using Infrastructure.Services.SaveLoad;
 using Infrastructure.Services.StaticData;
 using Infrastructure.StaticData;
+using UnityEngine;
 using UnityEngine.Localization.Settings;
 using Zenject;
 
@@ -17,6 +18,7 @@ namespace Infrastructure.States
         private readonly IPersistentProgressService _progressService;
         private readonly ISaveLoadService _saveLoadProgress;
         private readonly IPersistentConfigService _configService;
+        private readonly IStaticDataService _staticDataService;
         private readonly ConfigStaticData _config;
 
         public LoadProgressState(GameStateMachine stateMachine, DiContainer diContainer)
@@ -25,7 +27,9 @@ namespace Infrastructure.States
             _progressService = diContainer.Resolve<IPersistentProgressService>();
             _saveLoadProgress = diContainer.Resolve<ISaveLoadService>();
             _configService = diContainer.Resolve<IPersistentConfigService>();
-            _config = diContainer.Resolve<IStaticDataService>().ForConfig();
+            _staticDataService = diContainer.Resolve<IStaticDataService>();
+            
+            _config = _staticDataService.ForConfig();
         }
 
         public void Enter(string sceneName)
@@ -76,14 +80,22 @@ namespace Infrastructure.States
         private PlayerProgress NewProgress()
         {
             var progress =  new PlayerProgress(initialLevel: "0-1");
-
-            progress.HeroState.MaxHP = 50;
-            progress.HeroStats.Damage = 1;
-            progress.HeroStats.DamageRadius = 0.5f;
-            progress.HeroState.ResetHP();
+            
+            SetupDefaultHero(progress);
+            
             progress.GameProgressData.CurrentLevel = 1;
-      
+
             return progress;
+        }
+
+        private void SetupDefaultHero(PlayerProgress progress)
+        {
+            HeroStaticData heroStats = _staticDataService.ForHero(HeroTypeId.NekoChan);
+            progress.HeroState.MaxHP = heroStats.Hp;
+            progress.HeroState.CurrentHP = heroStats.Hp;
+            progress.HeroStats.Damage = heroStats.Damage;
+            progress.HeroStats.DamageRadius = heroStats.Cleavage;
+            progress.HeroState.ResetHP();
         }
     }
 }

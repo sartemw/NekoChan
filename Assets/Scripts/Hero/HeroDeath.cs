@@ -36,7 +36,8 @@ namespace Hero
       Attack.enabled = false;
       Animator.PlayDeath();
 
-      Instantiate(DeathFx, transform.position, Quaternion.identity);
+      var fx = Instantiate(DeathFx, transform.position, Quaternion.identity);
+      fx.SetActive(true);
     }
   }
 }
