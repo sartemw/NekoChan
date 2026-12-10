@@ -38,8 +38,11 @@ namespace Infrastructure.Factory
     private readonly IPersistentProgressService _persistentProgressService;
     private readonly IWindowService _windowService;
     private readonly IAnalyticsService _analyticsService;
-    private readonly IGameStateMachine _stateMachine;
+    private IGameStateMachine _stateMachine;
     private readonly IParallaxService _parallaxService;
+    
+    public List<Transform> NekoSpawnPoits { get; set; }= new List<Transform>();
+    public List<Transform> EnemySpawnPoits { get; set; }= new List<Transform>();
 
     public GameFactory(DiContainer diContainer)
     {
@@ -50,12 +53,13 @@ namespace Infrastructure.Factory
       _persistentProgressService = diContainer.Resolve<IPersistentProgressService>();;
       _windowService = diContainer.Resolve<IWindowService>();;
       _analyticsService = diContainer.Resolve<IAnalyticsService>();;
-      _stateMachine = diContainer.Resolve<IGameStateMachine>();;
       _parallaxService = diContainer.Resolve<IParallaxService>();
     }
     
     public async Task WarmUp()
     {
+      _stateMachine = _diContainer.Resolve<IGameStateMachine>();;
+
       await _assets.Load<GameObject>(AssetAddress.Spawner);
       //await _assets.Load<GameObject>(AssetAddress.HeroPath);
     }
@@ -125,15 +129,17 @@ namespace Infrastructure.Factory
       MonsterStaticData monsterData = _staticData.ForMonster(typeId);
 
       GameObject prefab = await _assets.Load<GameObject>(monsterData.PrefabReference);
-      GameObject monster = Object.Instantiate(prefab, parent.position, Quaternion.identity, parent);
+      GameObject monster = Object.Instantiate(prefab, parent.position, Quaternion.identity, Camera.main.transform);
 
       switch (typeId)
       {
         case MonsterTypeId.GrandMa:
-          monster = CreateGrandMa(monster, monsterData);
+          //monster = CreateGrandMa(monster, monsterData);
           break;
         case MonsterTypeId.NekoSpawner:
-          monster = CreateNekoSpawner(monster, monsterData);
+          //monster = CreateNekoSpawner(monster, monsterData);
+          break;
+        case MonsterTypeId.Neko:
           break;
         default:
           throw new ArgumentOutOfRangeException(nameof(typeId), typeId, null);
@@ -162,14 +168,14 @@ namespace Infrastructure.Factory
 
     private GameObject CreateGrandMa(GameObject monster, MonsterStaticData monsterData)
     {
-      //do something with grandma
+      Debug.Log("CreateGrandMa");
       return monster;
     }
 
-    private GameObject CreateNekoSpawner(GameObject monster, MonsterStaticData monsterData)
+    private GameObject CreateNekoSpawner(GameObject neko, MonsterStaticData monsterData)
     {
-      //do something with cat
-      return monster;
+      Debug.Log("CreateNekoSpawner");
+      return neko;
     }
 
     public async Task<GameObject> CreateCutsceneMonster(MonsterTypeId typeId, Transform parent)
@@ -190,6 +196,16 @@ namespace Infrastructure.Factory
       spawner.Construct(this, isCutscene);
       spawner.MonsterTypeId = monsterTypeId;
       spawner.Id = spawnerId;
+      
+      switch (monsterTypeId)
+      {
+        case MonsterTypeId.GrandMa:
+          EnemySpawnPoits.Add(spawner.transform);
+          break;
+        case MonsterTypeId.NekoSpawner:
+          NekoSpawnPoits.Add(spawner.transform);
+          break;
+      }
     }
 
     private void Register(ISavedProgressReader progressReader)

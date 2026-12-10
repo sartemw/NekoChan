@@ -1,56 +1,75 @@
 ﻿using System;
-using System.Collections;
 using System.Collections.Generic;
+using System.Threading.Tasks;
+using DG.Tweening;
+using Infrastructure;
+using Infrastructure.Events;
+using Infrastructure.Factory;
+using Infrastructure.Logic.EnemySpawners;
+using Infrastructure.StaticData;
 using Persons;
 using UnityEngine;
 
 namespace GameElements
 {
-	public class Spawner : MonoBehaviour {
-		
-		[Header ("Возможное колличество объектов на сцене")]
-		public int NekoCounts;
-		public int EnemyCounts;
-		[Space]
-		[SerializeField] private List<Transform> _nekoSpawnPoits = new List<Transform>();
-		[SerializeField] private List<Transform> _enemySpawnPoits = new List<Transform>();
-		[Space]
-		[SerializeField] private GameObject _neko;
-		[SerializeField] private GameObject _enemy;
+	public class Spawner : ISpawner
+	{
+		private LevelStaticData _levelStaticData;
+		private IGameFactory _gameFactory;
+		private ICoroutineRunner _coroutineRunner;
+		private BaseOnEvent<LoadLevelSignals>  _onLoadLevelSignals  = new BaseOnEvent<LoadLevelSignals>();
+		public Spawner(LevelStaticData levelStaticData, IGameFactory factory)
+		{
+			_levelStaticData = levelStaticData;
+			_gameFactory = factory;
+		}
+
+		//[Header ("Возможное колличество объектов на сцене")]
+		private int _nekoCounts;
+		private int _enemyCounts;
+
+		private List<Transform> _nekoSpawnPoits = new List<Transform>();
+		private List<Transform> _enemySpawnPoits = new List<Transform>();
 
 		//подъем уровня сложности.
 		private int _pickupNekos = 0;
 
-		private int _commonNekoSpawnPoints, _commonEnemySpawnPoints;
+		private int _nekoSpawnPointsCount, _enemySpawnPointsCount;
+
 
 		//Листы объектов на сцене
 		private List<GameObject> _nekoList = new List<GameObject>();
 		private List<GameObject> _enemyList = new List<GameObject>();
 
+
 		//Листы занятых спаун поинтов
 		private List<Transform> _nekoUsedSpawnPointsList = new List<Transform>();
 		private List<Transform> _enemyUsedSpawnPointsList = new List<Transform>();
 
-	
-		private void Start()
-		{
-			//_playerEvent = GetComponent<WallTeleportContainer>().PlayerEvent;
-			if (NekoCounts > _nekoSpawnPoits.Count || EnemyCounts > _enemySpawnPoits.Count)
-				throw new ArgumentOutOfRangeException("Значение возможных объектов не должно быть больше спаун поинтов");
-			_commonEnemySpawnPoints = _enemySpawnPoits.Count;
-			_commonNekoSpawnPoints = _nekoSpawnPoits.Count;
 
-			// подписываемся / отписываемся на/с событие	
-			//_playerEvent.OnCollected.AddListener(NewSpawn);
-
-			StartCoroutine("SpawnNeko");
-			StartCoroutine("SpawnEnemy");
-		}	
-	
-		void OnDisable()
+		public void Init()
 		{
-			//_playerEvent.OnCollected.RemoveListener(NewSpawn);
+			EventBus.Subscribe(_onLoadLevelSignals.SetOnInvoke(StartSpawn));
 		}
+
+		public void StartSpawn(LoadLevelSignals obj)
+		{
+			_enemyCounts = _levelStaticData.EnemyCounts;
+			_nekoCounts = _levelStaticData.NekoCounts;
+			
+			_enemySpawnPoits = _gameFactory.EnemySpawnPoits;
+			_nekoSpawnPoits = _gameFactory.NekoSpawnPoits;
+			
+			if (_nekoCounts > _nekoSpawnPoits.Count || _enemyCounts > _enemySpawnPoits.Count)
+			{
+				throw new ArgumentOutOfRangeException("Значение возможных объектов не должно быть больше спаун поинтов");
+			}
+			_enemySpawnPointsCount = _enemySpawnPoits.Count;
+			_nekoSpawnPointsCount = _nekoSpawnPoits.Count;
+
+			SpawnNekoSpawner();
+			SpawnEnemy();
+		}	
 
 		//Если список котов меньше максимально возможного, то
 		//выбираем случайную точку
@@ -58,46 +77,42 @@ namespace GameElements
 		//добавляем кота в список котов на сцене
 		//добавляем выбранный спаун поинт в список использованных поинтов
 		//убираем выбранный спаун поин из списка доступных
-		IEnumerator SpawnNeko()
+		private async void SpawnNekoSpawner()
 		{
-			while (true)
+			while (_nekoList.Count < _nekoCounts)
 			{
-				if (_nekoList.Count < NekoCounts)
-				{
-					Transform usedSpawnPoint = _nekoSpawnPoits[UnityEngine.Random.Range(0, _nekoSpawnPoits.Count)];
+				Transform usedSpawnPoint = _nekoSpawnPoits[UnityEngine.Random.Range(0, _nekoSpawnPoits.Count)];
 
-					GameObject neko = Instantiate(_neko, usedSpawnPoint.position, Quaternion.identity);
+				GameObject nekoSpawner = await usedSpawnPoint.GetComponent<EnemySpawnPoint>().Spawn();
+				nekoSpawner.GetComponent<SpawnNeko>().GameFactory = _gameFactory;
+				
+				GameObject neko = await nekoSpawner.GetComponent<SpawnNeko>().Spawn();
+				neko.GetComponent<NekoController>().RespawnPoint = usedSpawnPoint;
 
-					neko.GetComponent<NekoController>().RespawnPoint = usedSpawnPoint;
-
-					_nekoList.Add(neko);
-					_nekoUsedSpawnPointsList.Add(usedSpawnPoint);				
-					_nekoSpawnPoits.Remove(usedSpawnPoint);
-				}
-
-				yield return new WaitForSeconds(3);
+				_nekoList.Add(nekoSpawner);
+				_nekoUsedSpawnPointsList.Add(usedSpawnPoint);				
+				_nekoSpawnPoits.Remove(usedSpawnPoint);
+				
+				await Task.Delay(3000);
 			}
 		}
 
 		//Аналогичная работа с SpawnNeko
-		IEnumerator SpawnEnemy()
+		private async void SpawnEnemy()
 		{
-			while (true)
+			while (_enemyList.Count < _enemyCounts)
 			{
-				yield return new WaitForSeconds(3);
+				await Task.Delay(3000);
+				
+				Transform usedSpawnPoint = _enemySpawnPoits[UnityEngine.Random.Range(0, _enemySpawnPoits.Count)];
 
-				if (_enemyList.Count < EnemyCounts)
-				{
-					Transform usedSpawnPoint = _enemySpawnPoits[UnityEngine.Random.Range(0, _enemySpawnPoits.Count)];
+				GameObject enemy = await usedSpawnPoint.GetComponent<EnemySpawnPoint>().Spawn();
 
-					GameObject enemy = Instantiate(_enemy, usedSpawnPoint.position, Quaternion.identity);
+				enemy.GetComponent<EnemyController>().RespawnPoint = usedSpawnPoint;
 
-					enemy.GetComponent<EnemyController>().RespawnPoint = usedSpawnPoint;
-
-					_enemyList.Add(enemy);
-					_enemyUsedSpawnPointsList.Add(usedSpawnPoint);
-					_enemySpawnPoits.Remove(usedSpawnPoint);
-				}				
+				_enemyList.Add(enemy);
+				_enemyUsedSpawnPointsList.Add(usedSpawnPoint);
+				_enemySpawnPoits.Remove(usedSpawnPoint);
 			}
 		}
 
@@ -122,17 +137,17 @@ namespace GameElements
 					int startCoroutineCount = 0;
 					_pickupNekos = 0;
 
-					if (NekoCounts < _commonNekoSpawnPoints)
+					if (_nekoCounts < _nekoSpawnPointsCount)
 					{
-						NekoCounts += 2;
+						_nekoCounts += 2;
 						if (startCoroutineCount == 0)
 						{
 							startCoroutineCount++;
-							StartCoroutine("SpawnNeko");
+							SpawnNekoSpawner();
 						}
 					}
-					if (EnemyCounts < _commonEnemySpawnPoints)
-						EnemyCounts += 1;
+					if (_enemyCounts < _enemySpawnPointsCount)
+						_enemyCounts += 1;
 				}
 			}
 
@@ -145,5 +160,10 @@ namespace GameElements
 				_enemyList.Remove(obj);
 			}
 		}
+	}
+
+	public interface ISpawner
+	{
+		public void Init();
 	}
 }

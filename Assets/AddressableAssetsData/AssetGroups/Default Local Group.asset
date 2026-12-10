@@ -27,6 +27,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: 7be5e8139d1a4554aa70c55a9148e6f8
+    m_Address: Neko
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: 86455475d3966d344a2c0c103ed7cb0b
     m_Address: LevelTransferTrigger
     m_ReadOnly: 0

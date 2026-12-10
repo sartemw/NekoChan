@@ -18,10 +18,14 @@ namespace Hero
     public float MovementSpeed;
     public float JumpForce;
     [Range(0, 5)] public float SlowSpeed;
-
-
-    private Vector2 _movementVector;
     [SerializeField] private float _fallThreshold = 0.1f;
+    
+    [Header("Landing Ray")]
+    [SerializeField] private float _landingRayDistance = 1f;
+    [SerializeField] private float _landingSlowFactor = 0.4f;
+    [SerializeField] private LayerMask _groundLayer;
+    
+    private Vector2 _movementVector;
     private IInputService _inputService;
     private Camera _camera;
     private HeroAnimator _animator;
@@ -67,10 +71,11 @@ namespace Hero
         if (_direction != Mathf.Sign(_movementVector.x))
           TurnHero();
       }
+      
+      Rigidbody2D.linearDamping = IsAboutToLand() ? _landingSlowFactor : 0f;
       Rigidbody2D.linearVelocity = new Vector2(
         MovementSpeed * _movementVector.x,
         Rigidbody2D.linearVelocity.y);
-
       UpdateFallState();
     }
     
@@ -95,7 +100,7 @@ namespace Hero
     #region
     private void Jump()
     {
-      if (_inputService.Axis.y > .5f && _isGround == true)
+      if (_inputService.Axis.y > .25f && _isGround == true)
       {
         _isGround = false;
         _animator.PlayJump();
@@ -152,6 +157,26 @@ namespace Hero
       _direction = -1 * _direction;
       MovementSpeed = SlowSpeed;
       _animator.PlayTurn();
+    }
+    
+    private bool IsAboutToLand()
+    {
+      if (!_isFall)
+        return false;
+     
+      Vector2 origin = new Vector2(_collider.bounds.center.x, _collider.bounds.min.y);
+
+      RaycastHit2D hit = Physics2D.Raycast(origin, Vector2.down, _landingRayDistance, _groundLayer);
+      return hit.collider != null;
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+      if (_collider == null) return;
+
+      Vector2 origin = new Vector2(_collider.bounds.center.x, _collider.bounds.min.y);
+      Gizmos.color = Color.yellow;
+      Gizmos.DrawLine(origin, origin + Vector2.down * _landingRayDistance);
     }
   }
 }

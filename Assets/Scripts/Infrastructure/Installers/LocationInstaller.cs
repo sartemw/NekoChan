@@ -12,6 +12,14 @@ namespace Infrastructure
         public void Initialize()
         {
             ResolvePublicContainer();
+            ResolveSpawner();
+        }
+
+        private void ResolveSpawner()
+        {
+            ISpawner spawner = Container.Resolve<ISpawner>();
+            
+            spawner.Init();
         }
 
         private void ResolvePublicContainer()

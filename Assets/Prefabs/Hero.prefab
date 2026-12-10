@@ -214,6 +214,11 @@ MonoBehaviour:
   JumpForce: 0
   SlowSpeed: 1.5
   _fallThreshold: 0.1
+  _landingRayDistance: 1
+  _landingSlowFactor: 15
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
 --- !u!114 &-4322096627574737912
 MonoBehaviour:
   m_ObjectHideFlags: 0

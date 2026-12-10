@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26a28a6feec1484aa1c04daa3a58b39d, type: 3}
   m_Name: 0-1
   m_EditorClassIdentifier: Assembly-CSharp::_1_Scripts.Infrastructure.StaticData.LevelStaticData
-  Cutscene: 0
+  NekoCounts: 4
+  EnemyCounts: 4
   LevelKey: 0-1
   EnemySpawners:
   - Id: 0-1_82963c93-c5c9-43b7-89bd-d21ef4e2ce29
@@ -68,5 +69,6 @@ MonoBehaviour:
     TransferTo: MainMenu
     Position: {x: 0, y: -9.58, z: 0}
   Music: 
+  Cutscene: 0
   IsCompleted: 0
   IsBossFight: 0

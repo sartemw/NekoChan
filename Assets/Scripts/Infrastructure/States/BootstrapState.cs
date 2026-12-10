@@ -33,7 +33,6 @@ namespace Infrastructure.States
       private void RegisterServices()
     {
       BindStateMachine();
-      BindGameFactory();
       BindSaveLoadService();
       
       EventBus.Invoke(new BootstrapFinishedSignal());
@@ -46,16 +45,7 @@ namespace Infrastructure.States
           .FromInstance(_stateMachine)
           .AsSingle();
       }
-      private void BindGameFactory()
-    {
-      IGameFactory gameFactory = new GameFactory
-      (_diContainer);
-
-      _diContainer
-        .Bind<IGameFactory>()
-        .FromInstance(gameFactory)
-        .AsSingle();
-    }
+      
       private void BindSaveLoadService()
     {
       ISaveLoadService saveLoadService = new SaveLoadService(

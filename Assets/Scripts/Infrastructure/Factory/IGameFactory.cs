@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using Infrastructure.Base.example;
+using Infrastructure.Logic.EnemySpawners;
 using Infrastructure.Services;
 using Infrastructure.Services.PersistentProgress;
 using Infrastructure.StaticData;
@@ -12,6 +13,8 @@ namespace Infrastructure.Factory
   {
     List<ISavedProgressReader> ProgressReaders { get; }
     List<ISavedProgress> ProgressWriters { get; set; }
+    List<Transform> NekoSpawnPoits { get; set; }
+    List<Transform> EnemySpawnPoits { get; set; }
     GameObject HeroGameObject { get; set; }
     Task<GameObject> CreateHero(Vector3 at);
     Task<GameObject> CreateHud();

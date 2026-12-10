@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1977406488328898521}
   - component: {fileID: 8974403433123987156}
   - component: {fileID: 7522223658139250025}
+  - component: {fileID: -433441995246959747}
   m_Layer: 0
   m_Name: NekoSpawner
   m_TagString: Untagged
@@ -91,3 +92,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &-433441995246959747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4203818589565231864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c269bf3aff4981a4fbaa9140525868, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Infrastructure.Logic.EnemySpawners.SpawnNeko

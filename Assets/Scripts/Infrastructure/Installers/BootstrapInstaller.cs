@@ -1,6 +1,7 @@
 ﻿using System.Collections.Generic;
 using GameElements;
 using Infrastructure.AssetManagement;
+using Infrastructure.Factory;
 using Infrastructure.Logic.Curtain;
 using Infrastructure.Services.Ads;
 using Infrastructure.Services.Analytics;
@@ -16,7 +17,6 @@ using Infrastructure.Services.StaticData;
 using Infrastructure.States;
 using Infrastructure.UI.Services.Factory;
 using Infrastructure.UI.Services.Windows;
-using Persons;
 using UnityEngine;
 using Zenject;
 
@@ -44,6 +44,8 @@ namespace Infrastructure
         private IPersistentConfigService _persistentConfig;
         private IParallaxService _parallaxService;
         private IWallTeleportContainer _wallTeleportContainer;
+        private ISpawner _spawner;
+        private IGameFactory _gameFactory;
 
         private IGameStatusService _gameStatusService;
 
@@ -61,12 +63,14 @@ namespace Infrastructure
             BindPersistentConfigService();
             BindUIFactory();
             BindWindowService();
-
             BindAudioService();
             BindLocalizationService();
             BindParallaxService();
-
             BindWallTeleportContainer();
+
+            BindGameFactory();
+
+            BindSpawner();
         }
 
         private void BindBootstrapInstaller()
@@ -217,13 +221,22 @@ namespace Infrastructure
                 .FromInstance(_parallaxService)
                 .AsSingle();
         }
+        
+        private void BindGameFactory()
+        {
+            _gameFactory = new GameFactory(Container);
+
+            Container
+                .Bind<IGameFactory>()
+                .FromInstance(_gameFactory)
+                .AsSingle();
+        }
 
         private static IInputService ChangeInputService() =>
             Application.isEditor
                 ? (IInputService) new StandaloneInputService()
                 : new MobileInputService();
 
-        #endregion
 
 
         private void BindWallTeleportContainer()
@@ -235,6 +248,17 @@ namespace Infrastructure
                 .FromInstance(_wallTeleportContainer)
                 .AsSingle();
         }
+
+        private void BindSpawner()
+        {
+            _spawner = new Spawner(_staticData.ForLevel("0-1"), _gameFactory);
+            
+            Container
+                .Bind<ISpawner>()
+                .FromInstance(_spawner)
+                .AsSingle();
+        }
+        #endregion
 
         public void Initialize() =>
             CreateGame();

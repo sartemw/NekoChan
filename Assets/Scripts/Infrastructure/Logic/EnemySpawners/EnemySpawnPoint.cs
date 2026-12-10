@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Threading.Tasks;
 using Infrastructure.Base.example;
 using Infrastructure.Data;
 using Infrastructure.Factory;
@@ -37,8 +38,10 @@ namespace Infrastructure.Logic.EnemySpawners
     {
       if (progress.KillData.ClearedSpawners.Contains(Id))
         _slain = true;
-      else 
-          Spawn();
+      
+      //убрать, чтобы спаунился сразу
+      //else 
+      //    Spawn();
     }
 
     public void UpdateProgress(PlayerProgress progress)
@@ -49,17 +52,20 @@ namespace Infrastructure.Logic.EnemySpawners
         slainSpawnersList.Add(Id);
     }
 
-    private async void Spawn()
+    public async Task<GameObject> Spawn()
     {
       GameObject monster = await _factory.CreateMonster(MonsterTypeId, transform);
+      
       _enemyDeath = monster.GetComponent<EnemyDeath>();
       //_enemyDeath.Happened += Slay;
+
+      return monster;
     }
 
     private void Slay()
     {
-      //if (_enemyDeath != null)
-       // _enemyDeath.Happened -= Slay;
+      if (_enemyDeath != null)
+        _enemyDeath.Happened -= Slay;
       
       _slain = true;
     }
